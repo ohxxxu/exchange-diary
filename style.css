@@ -1,0 +1,37 @@
+:root { --paper:#fbf7ee; --card:#fffdf8; --ink:#3b332b; --sub:#85796b; --line:#e4d9c6; --a:#4f7f5f; --b:#a8617a; --accent:#8a5a3b; }
+* { box-sizing: border-box; }
+body { margin:0 auto; max-width:720px; padding:0 14px 40px; background:var(--paper); color:var(--ink); font:16px/1.6 "Gowun Dodum","Malgun Gothic",sans-serif; }
+a { color:inherit; text-decoration:none; }
+header { display:flex; justify-content:space-between; align-items:center; padding:16px 0; border-bottom:2px dashed var(--line); }
+.logo { font-size:1.2rem; font-weight:bold; }
+button, .btn { font:inherit; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:8px; padding:6px 12px; cursor:pointer; }
+button.ghost { background:transparent; color:var(--accent); }
+input, textarea, select { font:inherit; width:100%; padding:8px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:inherit; }
+h2 { font-size:1.05rem; margin:22px 0 8px; }
+.ddays { display:flex; gap:8px; overflow-x:auto; margin-top:14px; }
+.dday { flex:0 0 auto; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 14px; }
+.dday b { display:block; font-size:1.3rem; color:var(--accent); }
+.search { margin-top:14px; }
+.calhead { display:flex; justify-content:space-between; align-items:center; margin:16px 0 8px; }
+.cal { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; }
+.cal .dow { text-align:center; font-size:.8rem; color:var(--sub); }
+.day { min-height:52px; padding:2px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); display:flex; flex-direction:column; align-items:center; }
+.day.today { border:2px solid var(--accent); }
+.day.sel { background:#f1e4cd; }
+.day.hit { background:#ffe58a; }
+.dots { display:flex; gap:3px; font-size:.7rem; align-items:center; flex-wrap:wrap; justify-content:center; }
+.dot { width:7px; height:7px; border-radius:50%; }
+.dot.a { background:var(--a); } .dot.b { background:var(--b); }
+.card { display:block; background:var(--card); border:1px solid var(--line); border-left:5px solid var(--a); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+.card.b { border-left-color:var(--b); }
+.card h3 { margin:2px 0; font-size:1rem; }
+.card p { white-space:pre-wrap; overflow-wrap:anywhere; margin:6px 0; }
+.card img { max-width:100%; border-radius:8px; display:block; margin:8px 0; }
+.meta, footer, .hint { font-size:.8rem; color:var(--sub); }
+.chip { display:inline-block; border:1px solid var(--line); border-radius:20px; padding:0 10px; margin:2px 4px 2px 0; font-size:.85rem; }
+.row { display:flex; gap:6px; margin-top:8px; flex-wrap:wrap; }
+.row input { flex:1; min-width:120px; }
+form label { display:block; margin:12px 0 4px; }
+.bar { width:18px; height:4px; border-radius:2px; background:#d99a2b; }
+.plan { background:var(--card); border:1px dashed #d99a2b; border-radius:10px; padding:10px 14px; margin-bottom:10px; }
+footer { margin-top:30px; text-align:center; }
